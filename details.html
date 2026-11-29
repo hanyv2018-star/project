@@ -21,12 +21,9 @@
 </div>
 
 <script>
-fetch("مشروع المتحف المصري .json")
-.then(response => response.json())
-.then(pharaohs => {
+  const params = new URLSearchParams(window.location.search);
 
-    const pharaoh = pharaohs[0];
-
+        const pharaoh = JSON.parse(params.get("pharaoh"));
     const card = document.getElementById("pharaoh-card");
 
     card.innerHTML = `
@@ -58,7 +55,7 @@ fetch("مشروع المتحف المصري .json")
             </div>
         </div>
     `;
-});
+
 </script>
 
 </body>

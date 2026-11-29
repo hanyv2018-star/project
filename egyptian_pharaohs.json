@@ -1,52 +1,191 @@
+
 [
   {
     "name": "Narmer (Menes)",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Narmer_Palette.jpg",
-    "description": "An early Egyptian ruler traditionally associated with the unification of Upper and Lower Egypt."
+    "description": "An early Egyptian ruler traditionally associated with the unification of Upper and Lower Egypt.",
+    "birth": "Unknown",
+    "death": "Around 3050 BCE (estimated)",
+    "reign_start": "Around 3100 BCE",
+    "reign_end": "Around 3050 BCE",
+    "reign_duration": "Approximately 30 years (uncertain)",
+    "era": "Early Dynastic Period",
+    "dynasty": "First Dynasty",
+    "capital": "Memphis",
+    "achievements": [
+      "Unified Upper and Lower Egypt (traditionally attributed to him).",
+      "Established the foundations of the Egyptian state.",
+      "Associated with the famous Narmer Palette."
+    ]
   },
   {
     "name": "Djoser",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser.jpg",
-    "description": "A Third Dynasty king whose Step Pyramid at Saqqara is one of Egypt's earliest monumental stone buildings."
+    "description": "A Third Dynasty king whose Step Pyramid at Saqqara is one of Egypt's earliest monumental stone buildings.",
+    "birth": "Unknown",
+    "death": "Around 2648 BCE",
+    "reign_start": "Around 2667 BCE",
+    "reign_end": "Around 2648 BCE",
+    "reign_duration": "Approximately 19 years",
+    "era": "Old Kingdom",
+    "dynasty": "Third Dynasty",
+    "capital": "Memphis",
+    "achievements": [
+      "Built the Step Pyramid at Saqqara.",
+      "Commissioned one of the earliest large stone complexes in Egypt.",
+      "His reign marked an important development in Egyptian architecture."
+    ]
   },
   {
     "name": "Khufu",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khufu_CEM.jpg",
-    "description": "The Fourth Dynasty pharaoh who commissioned the Great Pyramid of Giza."
+    "description": "The Fourth Dynasty pharaoh who commissioned the Great Pyramid of Giza.",
+    "birth": "Unknown",
+    "death": "Around 2566 BCE",
+    "reign_start": "Around 2589 BCE",
+    "reign_end": "Around 2566 BCE",
+    "reign_duration": "Approximately 23 years",
+    "era": "Old Kingdom",
+    "dynasty": "Fourth Dynasty",
+    "capital": "Memphis",
+    "achievements": [
+      "Commissioned the Great Pyramid of Giza.",
+      "Developed royal building projects.",
+      "Contributed to the architectural achievements of the Old Kingdom."
+    ]
   },
   {
     "name": "Hatshepsut",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut_MET_DTೊ.jpg",
-    "description": "A powerful Eighteenth Dynasty ruler who expanded trade and commissioned impressive temples, including at Deir el-Bahari."
+    "description": "A powerful Eighteenth Dynasty ruler who expanded trade and commissioned impressive temples, including at Deir el-Bahari.",
+    "birth": "Around 1507 BCE",
+    "death": "Around 1458 BCE",
+    "reign_start": "1479 BCE",
+    "reign_end": "1458 BCE",
+    "reign_duration": "Approximately 21 years",
+    "era": "New Kingdom",
+    "dynasty": "Eighteenth Dynasty",
+    "capital": "Thebes",
+    "achievements": [
+      "Organized a famous trading expedition to Punt.",
+      "Built the magnificent temple at Deir el-Bahari.",
+      "Expanded trade and economic activities.",
+      "Became one of ancient Egypt's most successful female rulers."
+    ]
   },
   {
     "name": "Thutmose III",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thutmose_III_mummy_head.jpg",
-    "description": "An Eighteenth Dynasty pharaoh known for successful military campaigns and the expansion of Egypt's empire."
+    "description": "An Eighteenth Dynasty pharaoh known for successful military campaigns and the expansion of Egypt's empire.",
+    "birth": "Around 1481 BCE",
+    "death": "1425 BCE",
+    "reign_start": "1479 BCE",
+    "reign_end": "1425 BCE",
+    "reign_duration": "Approximately 54 years, including co-regency",
+    "era": "New Kingdom",
+    "dynasty": "Eighteenth Dynasty",
+    "capital": "Thebes",
+    "achievements": [
+      "Led successful military campaigns.",
+      "Expanded Egypt's empire.",
+      "Won the famous Battle of Megiddo.",
+      "Strengthened Egypt's international influence."
+    ]
   },
   {
     "name": "Akhenaten",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhenaten_statue.jpg",
-    "description": "An Eighteenth Dynasty king who promoted the worship of the Aten and introduced major religious changes."
+    "description": "An Eighteenth Dynasty king who promoted the worship of the Aten and introduced major religious changes.",
+    "birth": "Around 1380 BCE",
+    "death": "Around 1336 BCE",
+    "reign_start": "Around 1353 BCE",
+    "reign_end": "Around 1336 BCE",
+    "reign_duration": "Approximately 17 years",
+    "era": "New Kingdom",
+    "dynasty": "Eighteenth Dynasty",
+    "capital": "Akhetaten (Amarna)",
+    "achievements": [
+      "Promoted the worship of the Aten.",
+      "Established a new capital at Akhetaten.",
+      "Introduced major religious and artistic changes.",
+      "Developed a distinctive artistic style."
+    ]
   },
   {
     "name": "Tutankhamun",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun_Mask.jpg",
-    "description": "The young pharaoh whose richly furnished tomb was discovered nearly intact in 1922."
+    "description": "The young pharaoh whose richly furnished tomb was discovered nearly intact in 1922.",
+    "birth": "Around 1341 BCE",
+    "death": "Around 1323 BCE",
+    "reign_start": "Around 1332 BCE",
+    "reign_end": "1323 BCE",
+    "reign_duration": "Approximately 9 years",
+    "era": "New Kingdom",
+    "dynasty": "Eighteenth Dynasty",
+    "capital": "Memphis and Thebes",
+    "achievements": [
+      "Restored traditional Egyptian religious practices.",
+      "Re-established the worship of traditional Egyptian gods.",
+      "Restored temples and religious institutions.",
+      "His tomb was discovered by Howard Carter in 1922."
+    ]
   },
   {
     "name": "Seti I",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seti_I_at_Abydos.jpg",
-    "description": "A Nineteenth Dynasty ruler who restored temples and began the great temple complex at Abydos."
+    "description": "A Nineteenth Dynasty ruler who restored temples and began the great temple complex at Abydos.",
+    "birth": "Unknown",
+    "death": "Around 1279 BCE",
+    "reign_start": "Around 1294 BCE",
+    "reign_end": "Around 1279 BCE",
+    "reign_duration": "Approximately 15 years",
+    "era": "New Kingdom",
+    "dynasty": "Nineteenth Dynasty",
+    "capital": "Memphis",
+    "achievements": [
+      "Built the Temple of Seti I at Abydos.",
+      "Restored religious monuments.",
+      "Led military campaigns in the Near East.",
+      "Strengthened Egypt's position in the region."
+    ]
   },
   {
     "name": "Ramesses II",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramesses_II_mummy.jpg",
-    "description": "One of ancient Egypt's best-known pharaohs, remembered for his long reign and major building projects."
+    "description": "One of ancient Egypt's best-known pharaohs, remembered for his long reign and major building projects.",
+    "birth": "Around 1303 BCE",
+    "death": "1213 BCE",
+    "reign_start": "1279 BCE",
+    "reign_end": "1213 BCE",
+    "reign_duration": "Approximately 66 years",
+    "era": "New Kingdom",
+    "dynasty": "Nineteenth Dynasty",
+    "capital": "Pi-Ramesses",
+    "achievements": [
+      "Built the temples of Abu Simbel.",
+      "Commissioned the Ramesseum.",
+      "Fought the Battle of Kadesh.",
+      "Signed a famous peace treaty with the Hittites.",
+      "Ruled Egypt for approximately 66 years."
+    ]
   },
   {
     "name": "Cleopatra VII",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra_VII_coin.jpg",
-    "description": "The last active ruler of the Ptolemaic Kingdom of Egypt, known for her political alliances with Rome."
+    "description": "The last active ruler of the Ptolemaic Kingdom of Egypt, known for her political alliances with Rome.",
+    "birth": "69 BCE",
+    "death": "30 BCE",
+    "reign_start": "51 BCE",
+    "reign_end": "30 BCE",
+    "reign_duration": "Approximately 21 years",
+    "era": "Ptolemaic Period",
+    "dynasty": "Ptolemaic Dynasty",
+    "capital": "Alexandria",
+    "achievements": [
+      "Maintained Egypt's independence for much of her reign.",
+      "Formed political alliances with Julius Caesar and Mark Antony.",
+      "Strengthened Egypt's diplomatic relations.",
+      "Was the last active ruler of the Ptolemaic Kingdom."
+    ]
   }
 ]

@@ -11,7 +11,7 @@
   function show_pharohs(p){const data = encodeURIComponent(JSON.stringify(p));
 
     window.location.href = "details.html?pharaoh=" + data;}
-    fetch("egyption_muesem.json")                      // 1. ask for the file
+    fetch("egyptian_pharaohs.json")                      // 1. ask for the file
       .then(response => response.json())        // 2. turn it into a list
       .then(pharaohs => {                       // 3. now we have the data
         const list = document.getElementById("pharohs-list");
