@@ -1,0 +1,62 @@
+[
+  {
+    "name": "نعرمر (مينا)",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Narmer_Palette.jpg",
+    "description": "حاكم مصري قديم يرتبط تقليديًا بتوحيد مصر العليا والسفلى.",
+    "link": "menes.html"
+  },
+  {
+    "name": "زوسر",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser.jpg",
+    "description": "ملك من الأسرة الثالثة، اشتهر بهرم زوسر المدرج في سقارة، وهو من أقدم المنشآت الحجرية الضخمة في مصر.",
+    "link":""
+  },
+  {
+    "name": "خوفو",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khufu_CEM.jpg",
+    "description": "فرعون من الأسرة الرابعة أمر ببناء الهرم الأكبر في الجيزة.",
+    "link":""
+  },
+  {
+    "name": "حتشبسوت",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut_MET_DTೊ.jpg",
+    "description": "حاكمة قوية من الأسرة الثامنة عشرة، اهتمت بالتجارة وشيدت معابد مهمة، من أشهرها معبد الدير البحري.",
+    "link":""
+  },
+  {
+    "name": "تحتمس الثالث",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thutmose_III_mummy_head.jpg",
+    "description": "فرعون من الأسرة الثامنة عشرة اشتهر بحملاته العسكرية وتوسيع نفوذ مصر.",
+    "link":""
+  },
+  {
+    "name": "أخناتون",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhenaten_statue.jpg",
+    "description": "ملك من الأسرة الثامنة عشرة، دعا إلى عبادة آتون وأحدث تغييرات دينية كبيرة في مصر.",
+    "link":""
+  },
+  {
+    "name": "توت عنخ آمون",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun_Mask.jpg",
+    "description": "فرعون تولى الحكم وهو صغير، واشتهر باكتشاف مقبرته الغنية شبه السليمة عام 1922.",
+    "link":""
+  },
+  {
+    "name": "سيتي الأول",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seti_I_at_Abydos.jpg",
+    "description": "ملك من الأسرة التاسعة عشرة اهتم بترميم المعابد وبدأ إنشاء مجمع معابد أبيدوس.",
+    "link":""
+  },
+  {
+    "name": "رمسيس الثاني",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramesses_II_mummy.jpg",
+    "description": "من أشهر فراعنة مصر القديمة، عُرف بطول فترة حكمه ومشروعاته المعمارية الضخمة.",
+    "link":""
+  },
+  {
+    "name": "كليوباترا السابعة",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra_VII_coin.jpg",
+    "description": "آخر حكام الأسرة البطلمية الفعليين في مصر، واشتهرت بتحالفاتها السياسية مع روما.",
+    "link":""
+  }
+]

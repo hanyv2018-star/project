@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Narmer (Menes)",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Narmer_Palette.jpg",
+    "description": "An early Egyptian ruler traditionally associated with the unification of Upper and Lower Egypt."
+  },
+  {
+    "name": "Djoser",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser.jpg",
+    "description": "A Third Dynasty king whose Step Pyramid at Saqqara is one of Egypt's earliest monumental stone buildings."
+  },
+  {
+    "name": "Khufu",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khufu_CEM.jpg",
+    "description": "The Fourth Dynasty pharaoh who commissioned the Great Pyramid of Giza."
+  },
+  {
+    "name": "Hatshepsut",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut_MET_DTೊ.jpg",
+    "description": "A powerful Eighteenth Dynasty ruler who expanded trade and commissioned impressive temples, including at Deir el-Bahari."
+  },
+  {
+    "name": "Thutmose III",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thutmose_III_mummy_head.jpg",
+    "description": "An Eighteenth Dynasty pharaoh known for successful military campaigns and the expansion of Egypt's empire."
+  },
+  {
+    "name": "Akhenaten",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhenaten_statue.jpg",
+    "description": "An Eighteenth Dynasty king who promoted the worship of the Aten and introduced major religious changes."
+  },
+  {
+    "name": "Tutankhamun",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun_Mask.jpg",
+    "description": "The young pharaoh whose richly furnished tomb was discovered nearly intact in 1922."
+  },
+  {
+    "name": "Seti I",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seti_I_at_Abydos.jpg",
+    "description": "A Nineteenth Dynasty ruler who restored temples and began the great temple complex at Abydos."
+  },
+  {
+    "name": "Ramesses II",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramesses_II_mummy.jpg",
+    "description": "One of ancient Egypt's best-known pharaohs, remembered for his long reign and major building projects."
+  },
+  {
+    "name": "Cleopatra VII",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra_VII_coin.jpg",
+    "description": "The last active ruler of the Ptolemaic Kingdom of Egypt, known for her political alliances with Rome."
+  }
+]
